@@ -1,0 +1,27 @@
+En este repositorio se ha adjuntado el código perteneciente a un laboratorio que se ha realizado de forma guiada para construir un chatbot local con reglas. A continuación, se muestran los objetivos y requisitos del chatbot:
+
+Objetivo
+    Implementar un chatbot local con reglas, sin usar NLP, que gestione al menos 20 intenciones relacionadas con una empresa ficticia (ElectroWord), incluyendo historial,
+    variaciones de respuestas, normalización de texto y protección anti-repetición. De manera específica, el laboratorio pretende:
+        • Comprender la lógica de funcionamiento de un chatbot simple basado en reglas.
+        • Utilizar Python como herramienta de desarrollo para construir aplicaciones
+            interactivas en consola.
+        • Implementar estructuras condicionales y funciones que permitan al sistema
+            responder a entradas definidas.
+        • Evaluar el comportamiento del chatbot frente a distintos casos de prueba.
+        • Documentar el proceso de implementación, identificando limitaciones y posibles
+            mejoras del sistema desarrollado.
+    Este enfoque tiene como finalidad sentar las bases de la programación interactiva, permitiendo que los estudiantes entiendan cómo a partir de instrucciones simples se
+    pueden desarrollar sistemas que simulen una conversación, sin necesidad de técnicas avanzadas de inteligencia artificial.
+
+Requisitos del chatbot
+    • Diccionario de intenciones amplio (≥ 20).
+    • Variaciones de respuesta (≥ 2 por intención).
+    • Normalización robusta (acentos, signos, espacios, mayúsculas/minúsculas).
+    • Palabras clave y coincidencias exactas.
+    • Historial con fecha y hora por sesión (JSON).
+    • Comando ayuda que liste intenciones disponibles.
+    • Contadores: mensajes usuario, total de turnos, intenciones más usadas.
+    • Protección anti-repetición de la última respuesta exacta.
+    
+Editor de código fuente: Visual Estudio Code con environment específico para este módulo, control de versiones con github.

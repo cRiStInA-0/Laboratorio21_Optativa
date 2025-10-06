@@ -1,0 +1,75 @@
+{
+  "sesion": {
+    "inicio": "2025-10-06T10:40:18",
+    "fin": "2025-10-06T10:43:36",
+    "mensajes_usuario": 9,
+    "total_turnos": 9,
+    "intenciones_uso": {
+      "saludo": 1,
+      "envios": 1,
+      "garantia": 1,
+      "politica_privacidad": 1,
+      "agradecimiento": 1,
+      "promociones": 1,
+      "productos_destacados": 1,
+      "que_hora_es": 1,
+      "despedida": 1
+    }
+  },
+  "interacciones": [
+    {
+      "timestamp": "2025-10-06T10:40:29",
+      "usuario": "Buenos días",
+      "bot": "¡Buenas! Gracias por contactar con ElectroWord, ¿qué necesitas?",
+      "intencion": "saludo"
+    },
+    {
+      "timestamp": "2025-10-06T10:40:46",
+      "usuario": "Me gustaría saber sobre los envios que realizais",
+      "bot": "Realizamos envíos en 24/48 horas en la península.",
+      "intencion": "envios"
+    },
+    {
+      "timestamp": "2025-10-06T10:41:02",
+      "usuario": "¿Y cuál es la garantía?",
+      "bot": "Ofrecemos garantía legal de 2 años en nuestros productos.",
+      "intencion": "garantia"
+    },
+    {
+      "timestamp": "2025-10-06T10:41:46",
+      "usuario": "¿Cuáles son las políticas de privacidad?",
+      "bot": "Nuestra política de privacidad está disponible online en ElectroWord.",
+      "intencion": "politica_privacidad"
+    },
+    {
+      "timestamp": "2025-10-06T10:41:58",
+      "usuario": "Ok, muchas gracias",
+      "bot": "ElectroWord te agradece tu confianza.",
+      "intencion": "agradecimiento"
+    },
+    {
+      "timestamp": "2025-10-06T10:42:34",
+      "usuario": "Otra cosa, ¿Podrías indicarme las ofertas?",
+      "bot": "Consulta nuestras promociones y descuentos en la web.",
+      "intencion": "promociones"
+    },
+    {
+      "timestamp": "2025-10-06T10:43:06",
+      "usuario": "Entendido, ¿y sobre los productos recomendados?",
+      "bot": "Nuestros productos más vendidos son portátiles, smartphones y televisores.",
+      "intencion": "productos_destacados"
+    },
+    {
+      "timestamp": "2025-10-06T10:43:18",
+      "usuario": "¿Qué hora es?",
+      "bot": "Ahora mismo son las 10:40:18.",
+      "intencion": "que_hora_es"
+    },
+    {
+      "timestamp": "2025-10-06T10:43:36",
+      "usuario": "Ok, adiós",
+      "bot": "Chao, que tengas un excelente día.",
+      "intencion": "despedida"
+    }
+  ]
+}
